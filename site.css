@@ -1561,3 +1561,27 @@ h3 {
     row-gap: 10px;
   }
 }
+
+/* Study Guides navigation — maintain accessible link targets with five destinations. */
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.nav-links a:focus-visible {
+  outline: 2px solid var(--moss);
+  outline-offset: 4px;
+}
+.nav-links a[aria-current="page"] {
+  color: var(--pine);
+  border-bottom: 2px solid var(--teal);
+}
+@media (max-width: 560px) {
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    column-gap: 12px;
+    row-gap: 0;
+  }
+}
